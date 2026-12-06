@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Main dashboard for the Hospital Management System.">
+    <title>Dashboard - Hospital Management System</title>
+</head>
+<body>
+
+    <header>
+        <img src="assets/logo.png" alt="Hospital Logo" width="80" height="80">
+        <h1>Dashboard</h1>
+        <p>Welcome to the Hospital Management System dashboard.</p>
+    </header>
+
+    <nav aria-label="Main navigation">
+        <ul>
+            <li><a href="patients/list.html">Patients</a></li>
+            <li><a href="appointments/schedule.html">Appointment Schedule</a></li>
+            <li><a href="doctors/list.html">Doctors</a></li>
+            <li><a href="departments.html">Departments</a></li>
+            <li><a href="pharmacy/inventory.html">Pharmacy Inventory</a></li>
+            <li><a href="laboratory/requests.html">Laboratory Requests</a></li>
+            <li><a href="billing/invoices.html">Billing Invoices</a></li>
+            <li><a href="reports.html">Reports</a></li>
+            <li><a href="settings.html">Settings</a></li>
+            <li><a href="index.html">Logout</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <section aria-label="Summary cards">
+            <h2>Summary</h2>
+            <ul>
+                <li>
+                    <h3>Total Patients</h3>
+                    <p>1,248</p>
+                </li>
+                <li>
+                    <h3>Today's Appointments</h3>
+                    <p>32</p>
+                </li>
+                <li>
+                    <h3>Available Doctors</h3>
+                    <p>14</p>
+                </li>
+                <li>
+                    <h3>Emergency Cases</h3>
+                    <p>3</p>
+                </li>
+            </ul>
+        </section>
+
+        <section aria-label="Recent activity">
+            <h2>Recent Activity</h2>
+            <table>
+                <caption>Recent hospital activity</caption>
+                <thead>
+                    <tr>
+                        <th scope="col">Time</th>
+                        <th scope="col">Activity</th>
+                        <th scope="col">Module</th>
+                        <th scope="col">Status</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>10:15 AM</td>
+                        <td>New patient registration</td>
+                        <td>Patients</td>
+                        <td>Completed</td>
+                    </tr>
+                    <tr>
+                        <td>09:40 AM</td>
+                        <td>Appointment scheduled</td>
+                        <td>Appointments</td>
+                        <td>Confirmed</td>
+                    </tr>
+                    <tr>
+                        <td>09:05 AM</td>
+                        <td>Lab result released</td>
+                        <td>Laboratory</td>
+                        <td>Completed</td>
+                    </tr>
+                    <tr>
+                        <td>08:30 AM</td>
+                        <td>Invoice generated</td>
+                        <td>Billing</td>
+                        <td>Pending</td>
+                    </tr>
+                    <tr>
+                        <td>08:00 AM</td>
+                        <td>Pharmacy stock updated</td>
+                        <td>Pharmacy</td>
+                        <td>Completed</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Hospital Management System. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
