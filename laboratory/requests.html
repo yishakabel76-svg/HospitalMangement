@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Create and review laboratory test requests for the Hospital Management System.">
+    <title>Laboratory Requests - Hospital Management System</title>
+</head>
+<body>
+
+    <header>
+        <img src="../assets/logo.png" alt="Hospital Logo" width="80" height="80">
+        <h1>Laboratory Requests</h1>
+        <p>Create and review laboratory test requests.</p>
+
+        <nav aria-label="Laboratory navigation">
+            <ul>
+                <li><a href="../dashboard.html">Dashboard</a></li>
+                <li><a href="results.html">Laboratory Results</a></li>
+                <li><a href="../index.html">Return to Home</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section aria-labelledby="new-request-heading">
+            <h2 id="new-request-heading">New Test Request</h2>
+            <p>This HTML-only demonstration does not save submitted requests.</p>
+
+            <form action="#requests" method="post" aria-label="New laboratory test request">
+                <fieldset>
+                    <legend>Request details</legend>
+
+                    <p>
+                        <label for="patient-id">Patient ID:</label><br>
+                        <input type="text" id="patient-id" name="patient-id" placeholder="For example, ET-1001" required>
+                    </p>
+
+                    <p>
+                        <label for="patient-name">Patient name:</label><br>
+                        <input type="text" id="patient-name" name="patient-name" required>
+                    </p>
+
+                    <p>
+                        <label for="test-type">Test:</label><br>
+                        <select id="test-type" name="test-type" required>
+                            <option value="">-- Select a test --</option>
+                            <option value="complete-blood-count">Complete blood count (CBC)</option>
+                            <option value="basic-metabolic-panel">Basic metabolic panel</option>
+                            <option value="urinalysis">Urinalysis</option>
+                            <option value="lipid-panel">Lipid panel</option>
+                        </select>
+                    </p>
+
+                    <p>
+                        <label for="priority">Priority:</label><br>
+                        <select id="priority" name="priority" required>
+                            <option value="routine">Routine</option>
+                            <option value="urgent">Urgent</option>
+                            <option value="stat">STAT</option>
+                        </select>
+                    </p>
+
+                    <p>
+                        <label for="requested-by">Requested by:</label><br>
+                        <input type="text" id="requested-by" name="requested-by" required>
+                    </p>
+
+                    <p>
+                        <label for="clinical-notes">Clinical notes:</label><br>
+                        <textarea id="clinical-notes" name="clinical-notes" rows="4" cols="40"></textarea>
+                    </p>
+                </fieldset>
+
+                <p>
+                    <button type="submit">Submit Request</button>
+                    <button type="reset">Clear Form</button>
+                </p>
+            </form>
+        </section>
+
+        <section id="requests" aria-labelledby="requests-heading">
+            <h2 id="requests-heading">Recent Requests</h2>
+            <p>Sample records for demonstration only.</p>
+
+            <table>
+                <caption>Recent laboratory test requests</caption>
+                <thead>
+                    <tr>
+                        <th scope="col">Request ID</th>
+                        <th scope="col">Patient ID</th>
+                        <th scope="col">Patient</th>
+                        <th scope="col">Test</th>
+                        <th scope="col">Priority</th>
+                        <th scope="col">Requested</th>
+                        <th scope="col">Status</th>
+                        <th scope="col">Result</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>LR-2026-1042</td>
+                        <td>ET-1001</td>
+                        <td>Abebe Kebede</td>
+                        <td>Complete blood count (CBC)</td>
+                        <td>Routine</td>
+                        <td><time datetime="2026-12-06">06 Dec 2026</time></td>
+                        <td>Completed</td>
+                        <td><a href="results.html#lr-2026-1042">View result</a></td>
+                    </tr>
+                    <tr>
+                        <td>LR-2026-1043</td>
+                        <td>ET-1002</td>
+                        <td>Meseret Alemu</td>
+                        <td>Urinalysis</td>
+                        <td>Urgent</td>
+                        <td><time datetime="2026-12-06">06 Dec 2026</time></td>
+                        <td>In progress</td>
+                        <td>Not available</td>
+                    </tr>
+                    <tr>
+                        <td>LR-2026-1044</td>
+                        <td>ET-1003</td>
+                        <td>Tadesse Getahun</td>
+                        <td>Basic metabolic panel</td>
+                        <td>Routine</td>
+                        <td><time datetime="2026-12-05">05 Dec 2026</time></td>
+                        <td>Completed</td>
+                        <td><a href="results.html#lr-2026-1044">View result</a></td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <p><a href="../dashboard.html">Back to Dashboard</a></p>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Hospital Management System. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
