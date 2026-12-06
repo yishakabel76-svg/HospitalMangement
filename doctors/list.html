@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Directory of hospital doctors, their specialties, departments and availability.">
+    <title>Doctors | Hospital Management System</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Hospital Management System</h1>
+        <p>Your health is our priority.</p>
+
+        <nav aria-label="Main navigation">
+            <ul>
+                <li><a href="../index.html">Home</a></li>
+                <li><a href="../departments.html">Departments</a></li>
+                <li><a href="../doctors/list.html" aria-current="page">Doctors</a></li>
+                <li><a href="../appointments/schedule.html">Appointments</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <h2>Our Doctors</h2>
+        <p>Browse the doctors available at the hospital. Select a name to view a full profile and weekly availability.</p>
+
+        <section>
+            <h3>Find a Doctor</h3>
+
+            <form action="#" method="get">
+                <p>
+                    <label for="name">Name:</label>
+                    <input type="search" id="name" name="name" placeholder="Search by doctor name">
+                </p>
+
+                <p>
+                    <label for="department">Department:</label>
+                    <select id="department" name="department">
+                        <option value="">All departments</option>
+                        <option value="general-medicine">General Medicine</option>
+                        <option value="cardiology">Cardiology</option>
+                        <option value="pediatrics">Pediatrics</option>
+                        <option value="emergency">Emergency</option>
+                        <option value="laboratory">Laboratory</option>
+                        <option value="pharmacy">Pharmacy</option>
+                    </select>
+                </p>
+
+                <p>
+                    <label for="day">Available on:</label>
+                    <select id="day" name="day">
+                        <option value="">Any day</option>
+                        <option value="monday">Monday</option>
+                        <option value="tuesday">Tuesday</option>
+                        <option value="wednesday">Wednesday</option>
+                        <option value="thursday">Thursday</option>
+                        <option value="friday">Friday</option>
+                        <option value="saturday">Saturday</option>
+                        <option value="sunday">Sunday</option>
+                    </select>
+                </p>
+
+                <p>
+                    <button type="submit">Search</button>
+                    <button type="reset">Clear</button>
+                </p>
+            </form>
+        </section>
+
+        <section>
+            <h3>Doctor Directory</h3>
+
+            <table>
+                <caption>Doctors currently accepting appointments</caption>
+                <thead>
+                    <tr>
+                        <th scope="col">Name</th>
+                        <th scope="col">Specialty</th>
+                        <th scope="col">Department</th>
+                        <th scope="col">Availability</th>
+                        <th scope="col">Room</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><a href="profile.html">Dr. Selam Tesfaye</a></td>
+                        <td>Consultant Cardiologist</td>
+                        <td>Cardiology</td>
+                        <td>Mon&ndash;Wed, 08:00&ndash;14:00</td>
+                        <td>C-201</td>
+                    </tr>
+                    <tr>
+                        <td><a href="profile.html">Dr. Abel Girma</a></td>
+                        <td>Internist</td>
+                        <td>General Medicine</td>
+                        <td>Mon&ndash;Fri, 09:00&ndash;17:00</td>
+                        <td>G-105</td>
+                    </tr>
+                    <tr>
+                        <td><a href="profile.html">Dr. Ruth Mekonnen</a></td>
+                        <td>Pediatrician</td>
+                        <td>Pediatrics</td>
+                        <td>Tue&ndash;Sat, 08:00&ndash;13:00</td>
+                        <td>P-302</td>
+                    </tr>
+                    <tr>
+                        <td><a href="profile.html">Dr. Kalkidan Assefa</a></td>
+                        <td>Emergency Physician</td>
+                        <td>Emergency</td>
+                        <td>Daily, 07:00&ndash;19:00</td>
+                        <td>E-001</td>
+                    </tr>
+                    <tr>
+                        <td><a href="profile.html">Dr. Samuel Bekele</a></td>
+                        <td>Clinical Pathologist</td>
+                        <td>Laboratory</td>
+                        <td>Mon&ndash;Fri, 08:00&ndash;16:00</td>
+                        <td>L-110</td>
+                    </tr>
+                    <tr>
+                        <td><a href="profile.html">Dr. Hana Wolde</a></td>
+                        <td>Clinical Pharmacist</td>
+                        <td>Pharmacy</td>
+                        <td>Mon&ndash;Fri, 09:00&ndash;17:00</td>
+                        <td>PH-012</td>
+                    </tr>
+                    <tr>
+                        <td><a href="profile.html">Dr. Marta Gebru</a></td>
+                        <td>Cardiac Surgeon</td>
+                        <td>Cardiology</td>
+                        <td>Tue &amp; Thu, 10:00&ndash;15:00</td>
+                        <td>C-205</td>
+                    </tr>
+                    <tr>
+                        <td><a href="profile.html">Dr. Nahom Tesfaye</a></td>
+                        <td>Family Physician</td>
+                        <td>General Medicine</td>
+                        <td>Mon&ndash;Sat, 08:00&ndash;12:00</td>
+                        <td>G-107</td>
+                    </tr>
+                </tbody>
+                <tfoot>
+                    <tr>
+                        <td colspan="5">8 doctors listed.</td>
+                    </tr>
+                </tfoot>
+            </table>
+        </section>
+
+        <p><a href="../appointments/schedule.html">Book an appointment</a></p>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Hospital Management System. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
