@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="View and manage pharmacy medication inventory.">
+    <title>Pharmacy Inventory - Hospital Management System</title>
+</head>
+
+<body>
+
+    <header>
+        <img src="../assets/logo.png" alt="Hospital Logo" width="80" height="80">
+        <h1>Pharmacy Inventory</h1>
+        <p>Review medication stock levels and expiry dates.</p>
+
+        <nav aria-label="Pharmacy navigation">
+            <ul>
+                <li><a href="../dashboard.html">Dashboard</a></li>
+                <li><a href="inventory.html" aria-current="page">Pharmacy Inventory</a></li>
+                <li><a href="prescriptions.html">Prescriptions</a></li>
+                <li><a href="../index.html">Return to Home</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section aria-labelledby="inventory-heading">
+            <h2 id="inventory-heading">Medication Stock</h2>
+
+            <form action="#" method="get" aria-label="Search pharmacy inventory">
+                <label for="inventory-search">Search by medication or code:</label>
+                <input type="search" id="inventory-search" name="search" placeholder="Medication name or code">
+                <button type="submit">Search</button>
+            </form>
+
+            <table>
+                <caption>Current pharmacy inventory</caption>
+                <thead>
+                    <tr>
+                        <th scope="col">Item Code</th>
+                        <th scope="col">Medication</th>
+                        <th scope="col">Strength</th>
+                        <th scope="col">Form</th>
+                        <th scope="col">Quantity in Stock</th>
+                        <th scope="col">Reorder Level</th>
+                        <th scope="col">Expiry Date</th>
+                        <th scope="col">Status</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>MED-1001</td>
+                        <td>Paracetamol</td>
+                        <td>500 mg</td>
+                        <td>Tablet</td>
+                        <td>320</td>
+                        <td>100</td>
+                        <td>30 Sep 2027</td>
+                        <td>In stock</td>
+                    </tr>
+                    <tr>
+                        <td>MED-1002</td>
+                        <td>Amoxicillin</td>
+                        <td>250 mg</td>
+                        <td>Capsule</td>
+                        <td>42</td>
+                        <td>80</td>
+                        <td>15 Jun 2027</td>
+                        <td>Reorder required</td>
+                    </tr>
+                    <tr>
+                        <td>MED-1003</td>
+                        <td>Salbutamol</td>
+                        <td>100 mcg</td>
+                        <td>Inhaler</td>
+                        <td>65</td>
+                        <td>20</td>
+                        <td>12 Dec 2027</td>
+                        <td>In stock</td>
+                    </tr>
+                    <tr>
+                        <td>MED-1004</td>
+                        <td>Oral rehydration salts</td>
+                        <td>Standard</td>
+                        <td>Sachet</td>
+                        <td>18</td>
+                        <td>50</td>
+                        <td>01 Apr 2027</td>
+                        <td>Reorder required</td>
+                    </tr>
+                    <tr>
+                        <td>MED-1005</td>
+                        <td>Lisinopril</td>
+                        <td>10 mg</td>
+                        <td>Tablet</td>
+                        <td>145</td>
+                        <td>40</td>
+                        <td>20 Jan 2028</td>
+                        <td>In stock</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <section aria-labelledby="delivery-heading">
+            <h2 id="delivery-heading">Record a Stock Delivery</h2>
+
+            <form action="#" method="post" aria-label="Record medication stock delivery">
+                <fieldset>
+                    <legend>Delivery Details</legend>
+
+                    <p>
+                        <label for="item-code">Item Code:</label><br>
+                        <input type="text" id="item-code" name="item-code" required>
+                    </p>
+
+                    <p>
+                        <label for="medication-name">Medication Name:</label><br>
+                        <input type="text" id="medication-name" name="medication-name" required>
+                    </p>
+
+                    <p>
+                        <label for="quantity-received">Quantity Received:</label><br>
+                        <input type="number" id="quantity-received" name="quantity-received" min="1" required>
+                    </p>
+
+                    <p>
+                        <label for="expiry-date">Expiry Date:</label><br>
+                        <input type="date" id="expiry-date" name="expiry-date" required>
+                    </p>
+                </fieldset>
+
+                <p>
+                    <button type="submit">Record Delivery</button>
+                    <button type="reset">Clear</button>
+                </p>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Hospital Management System. All rights reserved.</p>
+    </footer>
+
+</body>
+
+</html>
