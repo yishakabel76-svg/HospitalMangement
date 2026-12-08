@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Daily appointment schedule for the hospital, with filters by date, department, doctor and status.">
+    <title>Appointment Schedule | Hospital Management System</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Hospital Management System</h1>
+        <p>Your health is our priority.</p>
+
+        <nav aria-label="Main navigation">
+            <ul>
+                <li><a href="../index.html">Home</a></li>
+                <li><a href="../departments.html">Departments</a></li>
+                <li><a href="../doctors/list.html">Doctors</a></li>
+                <li><a href="../appointments/schedule.html" aria-current="page">Appointments</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <h2>Appointment Schedule</h2>
+        <p>Appointments booked for <time datetime="2026-12-07">Monday, 7 December 2026</time>.</p>
+
+        <section>
+            <h3>Filter Appointments</h3>
+
+            <form action="#" method="get">
+                <p>
+                    <label for="date">Date:</label>
+                    <input type="date" id="date" name="date" value="2026-12-07">
+                </p>
+
+                <p>
+                    <label for="department">Department:</label>
+                    <select id="department" name="department">
+                        <option value="">All departments</option>
+                        <option value="general-medicine">General Medicine</option>
+                        <option value="cardiology">Cardiology</option>
+                        <option value="pediatrics">Pediatrics</option>
+                        <option value="emergency">Emergency</option>
+                        <option value="laboratory">Laboratory</option>
+                    </select>
+                </p>
+
+                <p>
+                    <label for="doctor">Doctor:</label>
+                    <input type="search" id="doctor" name="doctor" placeholder="Search by doctor name">
+                </p>
+
+                <p>
+                    <label for="status">Status:</label>
+                    <select id="status" name="status">
+                        <option value="">All statuses</option>
+                        <option value="confirmed">Confirmed</option>
+                        <option value="waiting">Waiting</option>
+                        <option value="cancelled">Cancelled</option>
+                    </select>
+                </p>
+
+                <p>
+                    <button type="submit">Apply filters</button>
+                    <button type="reset">Clear</button>
+                </p>
+            </form>
+        </section>
+
+        <section>
+            <h3>Today's Appointments</h3>
+
+            <table>
+                <caption>Appointments for Monday, 7 December 2026</caption>
+                <thead>
+                    <tr>
+                        <th scope="col">Time</th>
+                        <th scope="col">Patient</th>
+                        <th scope="col">Doctor</th>
+                        <th scope="col">Department</th>
+                        <th scope="col">Room</th>
+                        <th scope="col">Status</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><time datetime="2026-12-07T08:30">08:30</time></td>
+                        <td>Hanna Bekele</td>
+                        <td><a href="../doctors/profile.html">Dr. Selam Tesfaye</a></td>
+                        <td>Cardiology</td>
+                        <td>C-201</td>
+                        <td>Confirmed</td>
+                    </tr>
+                    <tr>
+                        <td><time datetime="2026-12-07T09:00">09:00</time></td>
+                        <td>Dawit Alemu</td>
+                        <td><a href="../doctors/profile.html">Dr. Abel Girma</a></td>
+                        <td>General Medicine</td>
+                        <td>G-105</td>
+                        <td>Confirmed</td>
+                    </tr>
+                    <tr>
+                        <td><time datetime="2026-12-07T09:15">09:15</time></td>
+                        <td>Meron Haile</td>
+                        <td><a href="../doctors/profile.html">Dr. Ruth Mekonnen</a></td>
+                        <td>Pediatrics</td>
+                        <td>P-302</td>
+                        <td>Waiting</td>
+                    </tr>
+                    <tr>
+                        <td><time datetime="2026-12-07T09:45">09:45</time></td>
+                        <td>Yonas Tadesse</td>
+                        <td><a href="../doctors/profile.html">Dr. Selam Tesfaye</a></td>
+                        <td>Cardiology</td>
+                        <td>C-201</td>
+                        <td>Confirmed</td>
+                    </tr>
+                    <tr>
+                        <td><time datetime="2026-12-07T10:15">10:15</time></td>
+                        <td>Sara Mohammed</td>
+                        <td><a href="../doctors/profile.html">Dr. Kalkidan Assefa</a></td>
+                        <td>Emergency</td>
+                        <td>E-001</td>
+                        <td>Confirmed</td>
+                    </tr>
+                    <tr>
+                        <td><time datetime="2026-12-07T10:30">10:30</time></td>
+                        <td>Tesfaye Lemma</td>
+                        <td><a href="../doctors/profile.html">Dr. Abel Girma</a></td>
+                        <td>General Medicine</td>
+                        <td>G-105</td>
+                        <td>Waiting</td>
+                    </tr>
+                    <tr>
+                        <td><time datetime="2026-12-07T11:00">11:00</time></td>
+                        <td>Lidya Gebre</td>
+                        <td><a href="../doctors/profile.html">Dr. Samuel Bekele</a></td>
+                        <td>Laboratory</td>
+                        <td>L-110</td>
+                        <td>Confirmed</td>
+                    </tr>
+                    <tr>
+                        <td><time datetime="2026-12-07T11:30">11:30</time></td>
+                        <td>Abebe Kebede</td>
+                        <td><a href="../doctors/profile.html">Dr. Ruth Mekonnen</a></td>
+                        <td>Pediatrics</td>
+                        <td>P-302</td>
+                        <td>Confirmed</td>
+                    </tr>
+                    <tr>
+                        <td><time datetime="2026-12-07T12:00">12:00</time></td>
+                        <td>Fatuma Ahmed</td>
+                        <td><a href="../doctors/profile.html">Dr. Nahom Tesfaye</a></td>
+                        <td>General Medicine</td>
+                        <td>G-107</td>
+                        <td>Cancelled</td>
+                    </tr>
+                    <tr>
+                        <td><time datetime="2026-12-07T12:15">12:15</time></td>
+                        <td>Kidist Alemu</td>
+                        <td><a href="../doctors/profile.html">Dr. Marta Gebru</a></td>
+                        <td>Cardiology</td>
+                        <td>C-205</td>
+                        <td>Waiting</td>
+                    </tr>
+                </tbody>
+                <tfoot>
+                    <tr>
+                        <td colspan="6">10 appointments scheduled: 6 confirmed, 3 waiting, 1 cancelled.</td>
+                    </tr>
+                </tfoot>
+            </table>
+        </section>
+
+        <p><a href="calendar.html">View the monthly calendar</a></p>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Hospital Management System. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
