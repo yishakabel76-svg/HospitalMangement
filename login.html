@@ -3,15 +3,68 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Placeholder page in the Hospital Management System site structure.">
-    <title>Login | Hospital Management System</title>
-    <link rel="stylesheet" href="css/style.css">
+    <meta name="description" content="Staff and patient login for the Hospital Management System.">
+    <title>Login - Hospital Management System</title>
 </head>
 <body>
-    <main>
+
+    <header>
+        <center><img src="assets/logo.png" alt="Hospital Logo" width="300" height="300"></center>
         <h1>Login</h1>
-        <p>This page is a structural placeholder. Its content will be added by the page owner.</p>
-        <p><a href="index.html">Back to home</a></p>
+        <p>Sign in to access the Hospital Management System.</p>
+
+        <nav aria-label="Supplementary navigation">
+            <ul>
+                <li><a href="index.html">Return to Home</a></li>
+                <li><a href="patients/register.html">New Patient? Register</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <form action="dashboard.html" method="post" aria-label="Login form">
+            <fieldset>
+                <legend>Account Credentials</legend>
+
+                <p>
+                    <label for="username">Email / Username:</label><br>
+                    <input type="email" id="username" name="username" required>
+                </p>
+
+                <p>
+                    <label for="password">Password:</label><br>
+                    <input type="password" id="password" name="password" required>
+                </p>
+            </fieldset>
+
+            <fieldset>
+                <legend>Role</legend>
+                <p>
+                    <label for="role">Role:</label><br>
+                    <select id="role" name="role" required>
+                        <option value="">-- Select Role --</option>
+                        <option value="admin">Admin</option>
+                        <option value="doctor">Doctor</option>
+                        <option value="receptionist">Receptionist</option>
+                        <option value="patient">Patient</option>
+                    </select>
+                </p>
+            </fieldset>
+
+            <p>
+                <button type="submit">Sign In</button>
+            </p>
+        </form>
+
+        <p>
+            <a href="index.html">Back to Home</a> &nbsp;|&nbsp;
+            <a href="patients/register.html">Register as a Patient</a>
+        </p>
     </main>
+
+    <footer>
+        <p>&copy; 2026 Hospital Management System. All rights reserved.</p>
+    </footer>
+
 </body>
 </html>

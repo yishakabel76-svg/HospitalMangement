@@ -3,15 +3,102 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Placeholder page in the Hospital Management System site structure.">
-    <title>Laboratory Results | Hospital Management System</title>
-    <link rel="stylesheet" href="../css/style.css">
+    <meta name="description" content="Review completed laboratory results for the Hospital Management System.">
+    <title>Laboratory Results - Hospital Management System</title>
 </head>
 <body>
-    <main>
+
+    <header>
+        <img src="../assets/logo.png" alt="Hospital Logo" width="80" height="80">
         <h1>Laboratory Results</h1>
-        <p>This page is a structural placeholder. Its content will be added by the page owner.</p>
-        <p><a href="../index.html">Back to home</a></p>
+        <p>Review completed laboratory tests and their recorded results.</p>
+
+        <nav aria-label="Laboratory navigation">
+            <ul>
+                <li><a href="../dashboard.html">Dashboard</a></li>
+                <li><a href="requests.html">Laboratory Requests</a></li>
+                <li><a href="../index.html">Return to Home</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section aria-labelledby="results-heading">
+            <h2 id="results-heading">Completed Results</h2>
+            <p>Sample records for demonstration only. Reference ranges can vary by laboratory and patient.</p>
+
+            <table>
+                <caption>Sample laboratory results</caption>
+                <thead>
+                    <tr>
+                        <th scope="col">Request ID</th>
+                        <th scope="col">Patient ID</th>
+                        <th scope="col">Patient</th>
+                        <th scope="col">Test</th>
+                        <th scope="col">Result</th>
+                        <th scope="col">Reference range</th>
+                        <th scope="col">Status</th>
+                        <th scope="col">Resulted</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr id="lr-2026-1042">
+                        <td rowspan="3">LR-2026-1042</td>
+                        <td rowspan="3">ET-1001</td>
+                        <td rowspan="3">Abebe Kebede</td>
+                        <td>Complete blood count (CBC) — Hemoglobin</td>
+                        <td>14.2 g/dL</td>
+                        <td>13.5–17.5 g/dL</td>
+                        <td>Within range</td>
+                        <td rowspan="3"><time datetime="2026-12-06">06 Dec 2026</time></td>
+                    </tr>
+                    <tr>
+                        <td>Complete blood count (CBC) — White blood cells</td>
+                        <td>7.2 × 10⁹/L</td>
+                        <td>4.0–11.0 × 10⁹/L</td>
+                        <td>Within range</td>
+                    </tr>
+                    <tr>
+                        <td>Complete blood count (CBC) — Platelets</td>
+                        <td>245 × 10⁹/L</td>
+                        <td>150–400 × 10⁹/L</td>
+                        <td>Within range</td>
+                    </tr>
+                    <tr id="lr-2026-1044">
+                        <td rowspan="3">LR-2026-1044</td>
+                        <td rowspan="3">ET-1003</td>
+                        <td rowspan="3">Tadesse Getahun</td>
+                        <td>Basic metabolic panel — Glucose</td>
+                        <td>96 mg/dL</td>
+                        <td>70–99 mg/dL</td>
+                        <td>Within range</td>
+                        <td rowspan="3"><time datetime="2026-12-05">05 Dec 2026</time></td>
+                    </tr>
+                    <tr>
+                        <td>Basic metabolic panel — Sodium</td>
+                        <td>139 mmol/L</td>
+                        <td>135–145 mmol/L</td>
+                        <td>Within range</td>
+                    </tr>
+                    <tr>
+                        <td>Basic metabolic panel — Creatinine</td>
+                        <td>0.9 mg/dL</td>
+                        <td>0.7–1.3 mg/dL</td>
+                        <td>Within range</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <p>
+            <a href="requests.html">Back to Laboratory Requests</a> &nbsp;|&nbsp;
+            <a href="../dashboard.html">Go to Dashboard</a>
+        </p>
     </main>
+
+    <footer>
+        <p>&copy; 2026 Hospital Management System. All rights reserved.</p>
+    </footer>
+
 </body>
 </html>

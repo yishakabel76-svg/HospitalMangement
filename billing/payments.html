@@ -1,17 +1,218 @@
+
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Placeholder page in the Hospital Management System site structure.">
-    <title>Payments | Hospital Management System</title>
-    <link rel="stylesheet" href="../css/style.css">
+    <title>Payment Management - Hospital Management System</title>
 </head>
+
 <body>
+
     <main>
-        <h1>Payments</h1>
-        <p>This page is a structural placeholder. Its content will be added by the page owner.</p>
-        <p><a href="../index.html">Back to home</a></p>
+
+        <header>
+            <h1>Payment Management</h1>
+            <p>Manage patient payments and transaction records.</p>
+        </header>
+
+        <section>
+
+            <h2>Payment Summary</h2>
+
+            <div>
+                <h3>Total Payments</h3>
+                <p>120</p>
+            </div>
+
+            <div>
+                <h3>Completed Payments</h3>
+                <p>100</p>
+            </div>
+
+            <div>
+                <h3>Pending Payments</h3>
+                <p>15</p>
+            </div>
+
+            <div>
+                <h3>Failed Payments</h3>
+                <p>5</p>
+            </div>
+
+        </section>
+
+        <section>
+
+            <h2>Record New Payment</h2>
+
+            <form>
+
+                <div>
+                    <label for="patient-id">Patient ID:</label>
+                    <input type="text" id="patient-id" name="patient-id"
+                        placeholder="Enter patient ID" required>
+                </div>
+
+                <div>
+                    <label for="invoice-id">Invoice ID:</label>
+                    <input type="text" id="invoice-id" name="invoice-id"
+                        placeholder="Enter invoice ID" required>
+                </div>
+
+                <div>
+                    <label for="amount">Payment Amount:</label>
+                    <input type="number" id="amount" name="amount"
+                        placeholder="Enter amount" min="0.01" step="0.01" required>
+                </div>
+
+                <div>
+                    <label for="payment-date">Payment Date:</label>
+                    <input type="date" id="payment-date" name="payment-date" required>
+                </div>
+
+                <div>
+                    <label for="payment-method">Payment Method:</label>
+
+                    <select id="payment-method" name="payment-method" required>
+                        <option value="">Select payment method</option>
+                        <option value="cash">Cash</option>
+                        <option value="card">Bank Card</option>
+                        <option value="bank-transfer">Bank Transfer</option>
+                        <option value="mobile-money">Mobile Money</option>
+                    </select>
+                </div>
+
+                <div>
+                    <label for="reference">Transaction Reference:</label>
+                    <input type="text" id="reference" name="reference"
+                        placeholder="Enter transaction reference">
+                </div>
+
+                <button type="submit">Record Payment</button>
+
+            </form>
+
+        </section>
+
+        <section>
+
+            <h2>Payment Records</h2>
+
+            <div>
+
+                <input type="search"
+                    placeholder="Search by payment ID, patient ID or name">
+
+                <select>
+                    <option value="">All Payment Statuses</option>
+                    <option value="completed">Completed</option>
+                    <option value="pending">Pending</option>
+                    <option value="failed">Failed</option>
+                </select>
+
+                <select>
+                    <option value="">All Payment Methods</option>
+                    <option value="cash">Cash</option>
+                    <option value="card">Bank Card</option>
+                    <option value="bank-transfer">Bank Transfer</option>
+                    <option value="mobile-money">Mobile Money</option>
+                </select>
+
+            </div>
+
+
+            <!-- Payment Table -->
+            <table border="1">
+
+                <thead>
+
+                    <tr>
+                        <th>Payment ID</th>
+                        <th>Invoice ID</th>
+                        <th>Patient ID</th>
+                        <th>Patient Name</th>
+                        <th>Payment Date</th>
+                        <th>Payment Method</th>
+                        <th>Amount</th>
+                        <th>Status</th>
+                        <th>Action</th>
+                    </tr>
+
+                </thead>
+
+
+                <tbody>
+
+                    <tr>
+                        <td>PAY-001</td>
+                        <td>INV-001</td>
+                        <td>PT-001</td>
+                        <td>John Smith</td>
+                        <td>2026-11-20</td>
+                        <td>Cash</td>
+                        <td>$150.00</td>
+                        <td>Completed</td>
+                        <td><button type="button">View</button></td>
+                    </tr>
+
+                    <tr>
+                        <td>PAY-002</td>
+                        <td>INV-002</td>
+                        <td>PT-002</td>
+                        <td>Sarah Johnson</td>
+                        <td>2026-11-25</td>
+                        <td>Bank Card</td>
+                        <td>$200.00</td>
+                        <td>Completed</td>
+                        <td><button type="button">View</button></td>
+                    </tr>
+
+                    <tr>
+                        <td>PAY-003</td>
+                        <td>INV-003</td>
+                        <td>PT-003</td>
+                        <td>David Brown</td>
+                        <td>2026-11-26</td>
+                        <td>Bank Transfer</td>
+                        <td>$100.00</td>
+                        <td>Pending</td>
+                        <td><button type="button">View</button></td>
+                    </tr>
+
+                    <tr>
+                        <td>PAY-004</td>
+                        <td>INV-004</td>
+                        <td>PT-001</td>
+                        <td>John Smith</td>
+                        <td>2026-12-01</td>
+                        <td>Mobile Money</td>
+                        <td>$300.00</td>
+                        <td>Completed</td>
+                        <td><button type="button">View</button></td>
+                    </tr>
+
+                    <tr>
+                        <td>PAY-005</td>
+                        <td>INV-005</td>
+                        <td>PT-004</td>
+                        <td>Mary Wilson</td>
+                        <td>2026-12-02</td>
+                        <td>Cash</td>
+                        <td>$200.00</td>
+                        <td>Failed</td>
+                        <td><button type="button">View</button></td>
+                    </tr>
+
+                </tbody>
+
+            </table>
+
+        </section>
+
     </main>
+
 </body>
+
 </html>
