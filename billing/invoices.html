@@ -1,0 +1,140 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Invoice Management - Hospital Management System</title>
+</head>
+
+<body>
+
+    <main>
+
+        <header>
+            <h1>Invoice Management</h1>
+            <p>Manage patient invoices and billing records.</p>
+        </header>
+
+        <section>
+            <h2>Invoice Summary</h2>
+
+            <div>
+                <h3>Total Invoices</h3>
+                <p>150</p>
+            </div>
+
+            <div>
+                <h3>Paid Invoices</h3>
+                <p>95</p>
+            </div>
+
+            <div>
+                <h3>Pending Invoices</h3>
+                <p>40</p>
+            </div>
+
+            <div>
+                <h3>Overdue Invoices</h3>
+                <p>15</p>
+            </div>
+        </section>
+
+        <section>
+            <h2>Invoice Records</h2>
+
+            <div>
+                <input type="search" placeholder="Search by patient name or invoice ID">
+
+                <select>
+                    <option value="">All Statuses</option>
+                    <option value="paid">Paid</option>
+                    <option value="pending">Pending</option>
+                    <option value="overdue">Overdue</option>
+                </select>
+
+                <button type="button">Add New Invoice</button>
+            </div>
+
+            <table border="1">
+
+                <thead>
+                    <tr>
+                        <th>Invoice ID</th>
+                        <th>Patient ID</th>
+                        <th>Patient Name</th>
+                        <th>Invoice Date</th>
+                        <th>Due Date</th>
+                        <th>Amount</th>
+                        <th>Status</th>
+                        <th>Action</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+
+                    <tr>
+                        <td>INV-001</td>
+                        <td>PT-001</td>
+                        <td>John Smith</td>
+                        <td>2026-11-20</td>
+                        <td>2026-12-05</td>
+                        <td>$250.00</td>
+                        <td>Paid</td>
+                        <td><button type="button">View</button></td>
+                    </tr>
+
+                    <tr>
+                        <td>INV-002</td>
+                        <td>PT-002</td>
+                        <td>Sarah Johnson</td>
+                        <td>2026-11-25</td>
+                        <td>2026-12-10</td>
+                        <td>$450.00</td>
+                        <td>Pending</td>
+                        <td><button type="button">View</button></td>
+                    </tr>
+
+                    <tr>
+                        <td>INV-003</td>
+                        <td>PT-003</td>
+                        <td>David Brown</td>
+                        <td>2026-11-10</td>
+                        <td>2026-11-25</td>
+                        <td>$150.00</td>
+                        <td>Overdue</td>
+                        <td><button type="button">View</button></td>
+                    </tr>
+
+                    <tr>
+                        <td>INV-004</td>
+                        <td>PT-001</td>
+                        <td>John Smith</td>
+                        <td>2026-12-01</td>
+                        <td>2026-12-15</td>
+                        <td>$300.00</td>
+                        <td>Pending</td>
+                        <td><button type="button">View</button></td>
+                    </tr>
+
+                    <tr>
+                        <td>INV-005</td>
+                        <td>PT-004</td>
+                        <td>Mary Wilson</td>
+                        <td>2026-12-02</td>
+                        <td>2026-12-16</td>
+                        <td>$200.00</td>
+                        <td>Paid</td>
+                        <td><button type="button">View</button></td>
+                    </tr>
+
+                </tbody>
+
+            </table>
+
+        </section>
+
+    </main>
+
+</body>
+</html>
